@@ -12,7 +12,18 @@ Once this is done you should be able to debug the flutter app but pressing F5 as
 
 ## Api
 
+This is a basic NodeJs (express) app, so you can just install the dependencies by running the following command in the api directory:
 
+```npm install``
+
+and then running the following commands to test and run the api:
+
+``npm run test``\
+``npm run start:dev``
+
+You can then open the api at the following URL:
+
+http://localhost:8080/
 
 ## The database
 
@@ -22,11 +33,11 @@ Once you have it installed, you need to do some basic setup.
 
 > Commands are available in the bin directory of the PostgreSql installation directory.
 
-1. First create a new user:
+1. First create a new user (using 'admin' as the password when prompted):
 
     ``createuser ApiUser``
 
-2. Then create the database:
+2. Then create the database (using the user you created in the previous step):
 
     ``createdb -U ApiUser wits-overflow``
 
@@ -42,6 +53,5 @@ Once you have it installed, you need to do some basic setup.
 
     ``npx sequelize db:migrate``\
     ``npx sequelize-cli db:seed:all``
-
 
     This should create the example table (TestData) in the database and seed it with an example record.
