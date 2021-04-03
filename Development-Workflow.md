@@ -1,5 +1,3 @@
-> _**Suggested Workflow**_
-
 #### Development
 
 1. For each user story picked up from the sprint backlog, the developer creates a new branch from the main branch.
