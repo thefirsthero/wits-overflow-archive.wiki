@@ -1,4 +1,16 @@
+> I'm using Visual Studio Code, so these instructions are based on that...
+
 ## App
+
+Follow the Flutter installation guide here: https://flutter.dev/docs/get-started/install.  Once it's installed, you will need to open the app directory as the root directory to work with the app code (flutter doesn't currently support sub-directory debugging - I think...)
+
+In the app directory, run the following command to install the Flutter dependencies:
+
+``flutter pub get``
+
+Once this is done you should be able to debug the flutter app but pressing F5 as per this page: https://flutter.dev/docs/get-started/test-drive?tab=vscode
+
+## Api
 
 
 
