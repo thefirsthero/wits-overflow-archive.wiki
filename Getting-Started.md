@@ -25,7 +25,7 @@ You can then open the api at the following URL:
 
 http://localhost:8080/
 
-## The database
+## Database
 
 You will need to install a local version of [PostgreSql](https://www.postgresql.org/) (or alternatively use a hosted solution - Heroku has some free options).
 
