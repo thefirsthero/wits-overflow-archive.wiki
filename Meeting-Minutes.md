@@ -1,0 +1,35 @@
+## 2021-04-01: Quick Catch-Up Meeting
+
+Just had a quick meeting to catch up and make sure no-one was having any problems.  Everyone continuing with actions from previous meeting.
+Anton to set up base projects and CI/CD.
+
+## 2021-03-31: General Meeting
+
+**Overview**
+
+Had a quick chat about the way forward 
+
+- [Discord Server](https://discord.gg/CMqfeJHCTp) has been created for team communication (in addition to the whatsapp group).
+- [Github project repo](https://github.com/matlalaReuben/wits-stackoverflow) created.
+- Meeting minutes will be captured in Github wiki.
+- Tech Stack decided upon:
+   * Front-End App (and website in second semester): [Flutter](https://flutter.dev/)
+   * API: [NodeJs](https://nodejs.org/en/)
+   * Database: PostgresSql
+   * Hosting: [Heroku](https://www.heroku.com/)
+   * Project Management (Scrum Board): [Taiga](https://www.taiga.io/)
+   * CI/CD: Github actions integrate well with Heroku.  If this doesn't work, [Travis CI](https://www.travis-ci.com/)
+   * Code Coverage: Coveralls (also check if github actions doesn't work for this to minimise tech stack)
+
+**Actions**
+
+- Anton to create [Taiga project](https://tree.taiga.io/project/gltch-software-design-2021-group-22). **DONE**
+- Everyone to please send Anton their Taiga usernames.
+- Cameron to add items to backlog once the Taiga project is set up.
+- Everyone to please familiarise themselves with Flutter and Heroku by next week Tuesday (**2021-04-06**)
+
+**Next Meeting(s)**
+- Tomorrow (2021-03-31): _General meeting_
+  Chance for everyone to check that their environments are set up and to raise any concerns.
+- Next Tuesday (2021-04-06): _Sprint Planning Meeting #1_
+  Backlog items to be prioritised and first sprint items to be selected.
