@@ -1,0 +1,9 @@
+- Mobile App
+- Ability to choose category (e.g. Computer Science), then class (e.g. COMS3009A) and then look up or ask a question
+- Favourite category / class
+- News feed of new questions in favourite categories
+- Security (Login and authorisation)
+- Post a new question
+- Add comments to a question
+- Answer a question
+- Upvote answers
