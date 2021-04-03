@@ -1,9 +1,9 @@
 ### Project Links
 
 - [Github Repo](https://github.com/gltch/wits-overflow)
-- [Releases](https://github.com/gltch/wits-overflow/releases)
-- [Flutter Web](https://wits-overflow.herokuapp.com/#/)
-- [NodeJs Api](https://wits-overflow-api.herokuapp.com/)
+- [Releases (APK)](https://github.com/gltch/wits-overflow/releases)
+- [Flutter Web (Production Release)](https://wits-overflow.herokuapp.com/#/)
+- [NodeJs Api (Production Release)](https://wits-overflow-api.herokuapp.com/)
 - [Flutter Web (Pre-Release)](https://wits-overflow-pre.herokuapp.com/#/)
 - [NodeJs Api (Pre-Release)](https://wits-overflow-pre-api.herokuapp.com/)
 - [Code Coverage (codecov.io)](https://app.codecov.io/gh/gltch/wits-overflow/)
