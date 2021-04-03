@@ -8,7 +8,7 @@ In the app directory, run the following command to install the Flutter dependenc
 
 ``flutter pub get``
 
-Once this is done you should be able to debug the flutter app but pressing F5 as per this page: https://flutter.dev/docs/get-started/test-drive?tab=vscode
+Once this is done you should be able to debug the flutter app by pressing F5 as per this page: https://flutter.dev/docs/get-started/test-drive?tab=vscode
 
 ## Api
 
