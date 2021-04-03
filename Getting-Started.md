@@ -14,7 +14,7 @@ Once this is done you should be able to debug the flutter app but pressing F5 as
 
 This is a basic NodeJs (express) app, so you can just install the dependencies by running the following command in the api directory:
 
-```npm install``
+``npm install``
 
 and then running the following commands to test and run the api:
 
