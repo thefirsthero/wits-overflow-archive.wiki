@@ -1,6 +1,17 @@
 ## 2021-04-06 : General Meeting
 
-Quick meeting to discuss the way forward for the rest of the sprint. Key deliverable for the current sprint (as discussed with Pierce) is to get a sign-on page going on the app, using OAuth2 and Open Id connect.  Cameron to look at implementing this in the next couple of days. 
+**Overview**:
+
+- Quick meeting to discuss the way forward for the rest of the sprint. 
+- Key deliverable for the current sprint (as discussed with Pierce) is to get a sign-on page going on the app, using OAuth2 and Open Id connect. 
+- [CI/CD process](https://github.com/gltch/wits-overflow/actions) with [code coverage](https://app.codecov.io/gh/gltch/wits-overflow) set up on [github repo](https://github.com/gltch/wits-overflow).
+
+
+**Actions:**
+
+- Cameron to look at implementing the sign-on functionality in the next couple of days.
+
+**Next Meeting(s)**
 
 Next meeting (on wednesday 2021-04-07) will be a longer design session to get the design of the app done so that we can break the backlog items into smaller tasks so that they can be assigned in the next sprint.
 
