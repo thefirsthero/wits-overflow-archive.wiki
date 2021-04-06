@@ -29,7 +29,7 @@ Had a quick chat about the way forward
 
 **Actions**
 
-- Anton to create [Taiga project](https://tree.taiga.io/project/gltch-software-design-2021-group-22). **DONE**
+- Anton to create [Taiga project](https://tree.taiga.io/project/gltch-software-design-2021-group-22).
 - Everyone to please send Anton their Taiga usernames.
 - Cameron to add items to backlog once the Taiga project is set up.
 - Everyone to please familiarise themselves with Flutter and Heroku by next week Tuesday (**2021-04-06**)
