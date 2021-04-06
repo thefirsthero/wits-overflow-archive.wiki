@@ -4,7 +4,7 @@
 
 - Quick meeting to discuss the way forward for the rest of the sprint. 
 - Key deliverable for the current sprint (as discussed with Pierce) is to get a sign-on page going on the app, using OAuth2 and Open Id connect. 
-- [CI/CD process](https://github.com/gltch/wits-overflow/actions) with [code coverage](https://app.codecov.io/gh/gltch/wits-overflow) set up on [github repo](https://github.com/gltch/wits-overflow) is complete.
+- [CI/CD process](https://github.com/gltch/wits-overflow/actions) with [code coverage](https://app.codecov.io/gh/gltch/wits-overflow) set up on [github repo](https://github.com/gltch/wits-overflow) is complete.  Confirmed with tutor that everything looks to be in order.
 
 
 **Actions:**
