@@ -1,3 +1,14 @@
+## 2021-04-07 : Design Session
+
+**Overview**:
+
+**Actions**:
+- Anton to add db migrations for the data model to code
+- 
+
+**Next Meeting(s)**
+- 2021-04-09 : Sprint 1 Retrospective
+
 ## 2021-04-06 : General Meeting
 
 **Overview**:
