@@ -1,10 +1,11 @@
 ## 2021-04-07 : Design Session
 
 **Overview**:
-- Created basic design diagrams for app.
-- Created ERD diagram for database model.
-- Created high-level system design diagram*
-- Created workflow / swimlane diagram*
+- Created diagrams based on the information we have so far (to be fleshed out and expanded upon as new information comes in):
+    - Basic design diagrams for app.
+    - ERD diagram for database model.
+    - High-level system design diagram*
+    - Workflow / swimlane diagram*
 - Added the rest of the user stories to the backlog.
 
 **Actions**:
