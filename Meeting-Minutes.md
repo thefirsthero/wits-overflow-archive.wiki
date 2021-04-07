@@ -1,9 +1,14 @@
 ## 2021-04-07 : Design Session
 
 **Overview**:
+- Created basic design diagrams for app.
+- Created ERD diagram for database model.
+- Created high-level system design diagram*
+- Created workflow / swimlane diagram*
+- Added the rest of the user stories to the backlog.
 
 **Actions**:
-- Anton to add db migrations for the data model to code
+- Add db migrations for the data model to code repo.
 - 
 
 **Next Meeting(s)**
