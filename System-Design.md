@@ -12,9 +12,9 @@ At a high level, the system will consist of a backend database to store the syst
 
 The system will store some user information as required from the system and retrieved from the users google account. 
 
-> **Question 1:** With the new POPIA act, if we store the user details, perhaps we should encrypt the data in the database...  Or just use the oauth session variable to access the required data?
+> **Question:** With the new POPIA act, if we store the user details, perhaps we should encrypt the data in the database...  Or just use the oauth session variable to access the required data?
 
-> **Question 2:** Potentially at some future date we will also be storing user roles for access management.
+> **Note:** Potentially at some future date we will also be storing user roles for access management.
 
 ### Courses and Modules
 
