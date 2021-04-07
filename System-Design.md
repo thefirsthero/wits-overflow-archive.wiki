@@ -23,3 +23,17 @@ Provision will be made for the system to store a list of (pre-configured) course
 ### Questions, Answers and User Comments
 
 The database will store all of the questions and answers posted by users.  It will also store a collection of comments that can be made on each question and answer.
+
+## UI Design
+
+### Login / Welcome Page
+
+![Login / Welcome Page](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/UI%20Design-Log%20in.png)
+
+When the user accesses the app, if they are not yet authenticated they will be redirected to a welcome screen where they will be introducted to the application and asked to log in.
+
+### Course and Module Favourite Management Page
+
+![Course and Module Favourites](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/UI%20Design-Favourite%20Management.png)
+
+The first time a user accesses the application they will be redirected to the favourites management screen to set up their favourite courses and modules.  This will allow the application to only display content which is relevant to the particular user.  They can also access this page at a future date to make modifications to their favourites.
