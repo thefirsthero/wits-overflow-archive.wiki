@@ -10,7 +10,7 @@
 
 **Actions**:
 - Need to add db migrations for the data model to code repo so that the database reflects the diagram.
-- Need to add diagrams to wiki.
+- Need to add diagrams to wiki and repo.
 
 **Next Meeting(s)**
 - 2021-04-09 : Sprint 1 Retrospective
