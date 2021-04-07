@@ -8,8 +8,8 @@
 - Added the rest of the user stories to the backlog.
 
 **Actions**:
-- Add db migrations for the data model to code repo.
-- 
+- Need to add db migrations for the data model to code repo so that the database reflects the diagram.
+- Need to add diagrams to wiki.
 
 **Next Meeting(s)**
 - 2021-04-09 : Sprint 1 Retrospective
