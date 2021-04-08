@@ -1,3 +1,7 @@
+## 2021-04-08 : Daily Stand-Up
+
+- Quick catch-up meeting to resolve any potential issues and to discuss final meeting for the sprint (retro and review).
+
 ## 2021-04-07 : Design Session
 
 **Overview**:
