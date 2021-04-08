@@ -1,6 +1,12 @@
 ## 2021-04-08 : Daily Stand-Up
 
+**Overview:**
+
 - Quick catch-up meeting to resolve any potential issues and to discuss final meeting for the sprint (retro and review).
+- Confirmed with tutor that retrospective meeting with her will happen during the lab period (14:15) on the monday after each sprint.
+
+**Actions:**
+- Cameron to email supervisor to confirm a fixed time for the sprint review meetings (to be held on the mondays before the retro with the tutor).
 
 ## 2021-04-07 : Design Session
 
