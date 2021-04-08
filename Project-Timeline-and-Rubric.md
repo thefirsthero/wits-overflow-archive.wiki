@@ -14,8 +14,12 @@
 
 ### High-Level Architectural Description
 
-
+![](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Rubric%20-%20High-Level%20Architectural%20Description.PNG)
 
 ### Sprint Retrospectives
 
+![](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Rubric%20-%20Retrospectives.PNG)
+
 ### Team Members Statement of Effort
+
+![](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Rubric%20-%20Student%20Statement%20of%20Effort.PNG)
