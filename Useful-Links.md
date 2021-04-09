@@ -19,6 +19,7 @@
 #### Security and Authentication
 
 - https://auth0.com/blog/get-started-with-flutter-authentication/
+- https://dev.to/carminezacc/securely-storing-jwts-in-flutter-web-apps-2nal
 
 #### Testing and Code Coverage
 
