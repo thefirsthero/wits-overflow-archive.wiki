@@ -20,7 +20,6 @@
     - Basic design diagrams for app layout.
     - ERD diagram for database model.
     - High-level system design diagram.
-    - Workflow / swimlane diagram.*
 - Added the rest of the user stories to the backlog.
 
 **Actions**:
