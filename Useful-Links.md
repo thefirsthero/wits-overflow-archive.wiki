@@ -20,6 +20,7 @@
 
 - https://auth0.com/blog/get-started-with-flutter-authentication/
 - https://dev.to/carminezacc/securely-storing-jwts-in-flutter-web-apps-2nal
+- https://auth0.com/rules/simple-domain-whitelist
 
 #### Testing and Code Coverage
 
