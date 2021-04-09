@@ -1,3 +1,8 @@
+## 2021-04-09 : Daily Stand-Up
+
+- Quick catch-up meeting to see if anyone has any issues (no-one has).
+- Pierce has been emailed and Cameron will confirm the meeting on Monday with him (potentially at 12:00).
+
 ## 2021-04-08 : Daily Stand-Up
 
 **Overview:**
