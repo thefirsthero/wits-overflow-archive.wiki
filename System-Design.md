@@ -10,7 +10,11 @@ At a high level, the system will consist of a backend database to store the syst
 
 ## Class diagram
 
-![](https://github.com/gltch/wits-overflow/blob/authorization/assets/images/class-diagram-transparent-background.png?raw=true)
+![Class diagram](https://github.com/gltch/wits-overflow/blob/authorization/assets/images/class-diagram-transparent-background.png?raw=true)
+
+## Activity Diagram
+
+![Activity Diagram](https://github.com/gltch/wits-overflow/blob/authorization/assets/images/class-diagram-transparent-background.png)
 
 ### Users
 
