@@ -1,3 +1,5 @@
+> **Note:** Please see [Sprint Reviews](https://github.com/gltch/wits-overflow/wiki/Sprint-Reviews) for updated / specific and ongoing requirements.
+
 ## High-Level Requirements
 
 - Mobile App \
