@@ -1,3 +1,8 @@
+## 2021-04-12 : Daily Stand-Up
+
+- Catch-up meeting to see how everyone is doing and if there are any issues.
+- Prep for sprint review and retro meetings later
+
 ## 2021-04-09 : Daily Stand-Up
 
 - Quick catch-up meeting to see if anyone has any issues (no-one has).
