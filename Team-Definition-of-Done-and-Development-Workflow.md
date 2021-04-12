@@ -1,3 +1,9 @@
+### Definition of Done
+
+- A developer is done with work for the current assigned user story when Unit / UI / Integration testing is completed (where applicable) and a pull request into the pre branch with the user's code has been approved by another developer.
+
+### Development Workflow
+
 #### Development
 
 1. For each user story picked up from the sprint backlog, the developer creates a new branch from the main branch.
