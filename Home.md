@@ -22,4 +22,4 @@ computer science students.
 
 #### Requirements
 
-- https://github.com/gltch/wits-overflow/wiki/High-Level-Requirements
+- https://github.com/gltch/wits-overflow/wiki/Requirements
