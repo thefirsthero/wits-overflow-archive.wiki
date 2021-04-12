@@ -22,3 +22,4 @@ _Users should be able to upvote or downvote other users answers and questions (n
 ## Potential Future Requirements
 
 - Allow for the creating of user roles to manage access to certain functionality / areas.
+- Implement a machine learning solution for finding related questions.
