@@ -14,7 +14,7 @@ At a high level, the system will consist of a backend database to store the syst
 
 ## Activity Diagram
 
-![Activity Diagram](https://github.com/gltch/wits-overflow/blob/authorization/assets/images/class-diagram-transparent-background.png)
+![Activity Diagram](https://github.com/gltch/wits-overflow/blob/authorization/assets/images/activity-diagram-transparent-background.png)
 
 ### Users
 
