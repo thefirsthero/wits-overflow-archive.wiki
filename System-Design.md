@@ -8,6 +8,10 @@ At a high level, the system will consist of a backend database to store the syst
 
 ![Database Design](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Database%20Design.png)
 
+## Class diagram
+
+![](https://github.com/gltch/wits-overflow/blob/authorization/assets/images/class-diagram-transparent-background.png?raw=true)
+
 ### Users
 
 The system will store some user information as required from the system and retrieved from the users google account. 
