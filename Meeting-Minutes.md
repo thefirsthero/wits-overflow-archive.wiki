@@ -1,3 +1,8 @@
+## 2021-04-13 : Daily Stand-Up
+
+- Stand-up meeting to see where we are and what needs to happen for this sprint.
+- Scheduled meeting for tomorrow to plan the sprint (update of UI designs and assigning of tasks).
+
 ## 2021-04-12 : Daily Stand-Up
 
 - Catch-up meeting to see how everyone is doing and if there are any issues.
