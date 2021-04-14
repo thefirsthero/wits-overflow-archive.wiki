@@ -46,6 +46,8 @@ http://localhost:8080/questions
 
 ## Database
 
+> **SECTION DEPRECATED!!!**
+
 You will need to install a local version of [PostgreSql](https://www.postgresql.org/) (or alternatively use a hosted solution - Heroku has some free options).
 
 Once you have it installed, you need to do some basic setup.
