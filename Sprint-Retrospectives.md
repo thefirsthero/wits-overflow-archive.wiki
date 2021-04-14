@@ -6,7 +6,7 @@
 
 - Went over user stories in taiga.  We only had one deliverable this sprint, which was to have the login / security functionality up and running, which we did complete successfully.
 - Went over the contents of the wiki on github, showed requirements analysis documentation, diagrams, meeting minutes etc.  Everything is in order.
-- Gave brief verbal of the project, with a summary of what is expected in the coming months.
+- Gave brief verbal overview of the project, with a summary of what is expected in the coming months.
 
 #### Feedback from Tutor:
 
