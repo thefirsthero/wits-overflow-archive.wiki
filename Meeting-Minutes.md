@@ -1,3 +1,8 @@
+## 2021-04-14 : Daily Stand-Up
+
+- Quick catch-up meeting. No issues.
+- Confirmed design session for this afternoon so that we can formalize new design requirements received in previous sprint review.
+
 ## 2021-04-13 : Daily Stand-Up
 
 - Stand-up meeting to see where we are and what needs to happen for this sprint.
