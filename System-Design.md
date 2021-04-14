@@ -8,21 +8,11 @@ At a high level, the system will consist of a backend database to store the syst
 
 ![Database Design](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Database%20Design.png)
 
-## Class diagram
 
-![Class diagram](https://github.com/gltch/wits-overflow/blob/authorization/assets/images/class-diagram-transparent-background.png?raw=true)
-
-## Activity Diagram
-
-![Activity Diagram](https://github.com/gltch/wits-overflow/blob/authorization/assets/images/activity-diagram-transparent-background.png)
 
 ### Users
 
 The system will store some user information as required from the system and retrieved from the users google account. 
-
-> **Question:** With the new POPIA act, if we store the user details, perhaps we should encrypt the data in the database...  Or just use the oauth session variable to access the required data?
-
-> **Note:** Potentially at some future date we will also be storing user roles for access management.
 
 ### Courses and Modules
 
@@ -62,3 +52,11 @@ The news feed (home page) will have a simple layout just containing the bare min
 When the user clicks on a question link in the news feed, they are redirected to the questions detail page.  Here they can add or edit a question (if they are the original author of the question) or add answers to the questions (and comments on both).  The user can also upvote / downvote answers made by other users and upvote / downvote the original question if it was a particularly good or bad question.
 
 ![Questions and Answers](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/UI%20Design-Question%20Page.png)
+
+## Class diagram
+
+![Class diagram](https://github.com/gltch/wits-overflow/blob/authorization/assets/images/class-diagram-transparent-background.png?raw=true)
+
+## Activity Diagram
+
+![Activity Diagram](https://github.com/gltch/wits-overflow/blob/authorization/assets/images/activity-diagram-transparent-background.png)
