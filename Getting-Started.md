@@ -12,18 +12,30 @@ Once this is done you should be able to debug the flutter app by pressing F5 as 
 
 ## Api
 
-This is a basic NodeJs (express) app, so you can just install the dependencies by running the following command in the api directory:
+Navigate to the /api directory and run the following command:
 
-``npm install``
+````
+npm run init
+````
 
-and then running the following commands to test and run the api:
+This will install any dependencies, generate the local Sqlite3 database 
+(if it doesn't exist already) and seed the database with data.
 
-``npm run test``\
-``npm run start:dev``
+Once this is done, run the following command to start the development 
+API server (with hot reloading):
 
-You can then open the api at the following URL:
+````
+npm run start:dev
+````
 
-http://localhost:8080/
+The API should then be running at the following location:
+
+http://localhost:8000
+
+You can try out the following endpoint to check that it is returning
+data correctly:
+
+http://localhost:8000/questions
 
 ## Database
 
