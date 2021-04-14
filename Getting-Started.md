@@ -46,7 +46,9 @@ http://localhost:8080/questions
 
 ## Database
 
-> **SECTION DEPRECATED!!!**
+```diff
+- NOTE THAT THIS SECTION HAS BEEN DEPRECATED!
+```
 
 You will need to install a local version of [PostgreSql](https://www.postgresql.org/) (or alternatively use a hosted solution - Heroku has some free options).
 
