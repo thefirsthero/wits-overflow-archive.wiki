@@ -38,6 +38,7 @@
 
 - https://sequelize.org/master/manual/migrations.html
 - https://scotch.io/tutorials/getting-started-with-node-express-and-postgres-using-sequelize
+- https://levelup.gitconnected.com/creating-sequelize-associations-with-the-sequelize-cli-tool-d83caa902233
 
 
 
