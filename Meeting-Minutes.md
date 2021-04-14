@@ -1,3 +1,11 @@
+## 2021-04-14 : Design Session
+
+#### Overview
+- Spent some time updating the wireframe diagrams for the UI design based on the specs received at the previous sprint review.
+
+#### Actions
+- Cameron to send wireframes to Pierce for approval.
+
 ## 2021-04-14 : Daily Stand-Up
 
 - Quick catch-up meeting. No issues.
