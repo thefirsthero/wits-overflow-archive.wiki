@@ -37,12 +37,12 @@ npm run start:dev
 
 The API should then be running at the following location:
 
-http://localhost:8000
+http://localhost:8080
 
 You can try out the following endpoint to check that it is returning
 data correctly:
 
-http://localhost:8000/questions
+http://localhost:8080/questions
 
 ## Database
 
