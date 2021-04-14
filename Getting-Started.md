@@ -21,7 +21,7 @@ npm run init
 This will install any dependencies, generate the local Sqlite3 database 
 (if it doesn't exist already) and seed the database with data.
 
-The database can be found in here:
+The database can be found here:
 
 ````
 /api/data/db/wits-overflow.sqlite3
