@@ -2,6 +2,10 @@
 
 #### Overview
 - Spent some time updating the wireframe diagrams for the UI design based on the specs received at the previous sprint review.
+- Added backlog user stories
+- Added acceptance criteria
+- Added tasks
+- Team members picked up initial tasks and will assign new tasks to themselves as the sprint progresses.
 
 #### Actions
 - Cameron to send wireframes to Pierce for approval.
