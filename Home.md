@@ -1,9 +1,17 @@
-## Group
-- Group 22: Cool Group Name
+## Group Information
+
+- **Number**: 22
+- **Name:** Cool Group Name
 
 ## Group Members
+
+#### Scrum Master
+
+- Cameron Cafferty (2115870)
+
+#### Development Team
+
 - Anton Stott (1759765)
-- Cameron Cafferty (2115870) [Scrum Master]
 - Mbusiso Siso (2126210)
 - Motsoaledi Matlala (1497069)
 - Mulalo Moditambi (1828618)
