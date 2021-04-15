@@ -1,3 +1,8 @@
+## 2021-04-15 : Daily Stand-Up
+
+- Quick catch-up meeting. No issues.
+- Sprint progressing as planned.
+
 ## 2021-04-14 : Design Session
 
 #### Overview
