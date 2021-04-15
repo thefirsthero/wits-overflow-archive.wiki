@@ -19,7 +19,3 @@
 
 For any computer programmer [Stack Overflow](https://stackoverflow.com/) has been a key aid in debugging your buggy source code. It is an online community of developers aimed asking and answering questions related to computer programming. In this project, you will build a similar version aimed at helping wits.
 computer science students.
-
-#### Requirements
-
-- https://github.com/gltch/wits-overflow/wiki/Requirements
