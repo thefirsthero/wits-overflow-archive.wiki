@@ -1,7 +1,7 @@
 ## 2021-04-16 : Daily Stand-Up
 
--Quick catch-up meeting. No issues
--Sprint progressing as expected
+- Quick catch-up meeting. No issues
+- Sprint progressing as expected
 
 ## 2021-04-15 : Daily Stand-Up
 
