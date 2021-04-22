@@ -11,6 +11,8 @@
 - 2021-04-19
 - 2021-04-16
 
+> Changing the logging format for stand-up meetings, since we just add the same information every time.
+
 ## 2021-04-15 : Daily Stand-Up
 
 - Quick catch-up meeting. No issues.
