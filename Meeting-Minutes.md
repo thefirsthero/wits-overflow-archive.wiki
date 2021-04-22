@@ -11,7 +11,7 @@
 - 2021-04-19
 - 2021-04-16
 
-> Changing the logging format for stand-up meetings, since we just add the same information every time.
+> 2021-04-22: Changing the logging format for stand-up meetings, since we just add the same information every time. 
 
 ## 2021-04-15 : Daily Stand-Up
 
