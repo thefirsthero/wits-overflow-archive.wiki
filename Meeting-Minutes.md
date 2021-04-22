@@ -1,23 +1,15 @@
-## 2021-04-22 : Daily Stand-Up
-- Quick catch-up meeting. No issues
-- Sprint progressing as expected
+## Stand-Up Meetings
 
-## 2021-04-21 : Daily Stand-Up
-- Quick catch-up meeting. No issues
-- Sprint progressing as expected
+- Time-boxed catch-up meeting.
+- Sprint status checks.
+- Checking for issues and impediments in team.
 
-## 2021-04-20 : Daily Stand-Up
-- Quick catch-up meeting. No issues
-- Sprint progressing as expected
-
-## 2021-04-19 : Daily Stand-Up
-- Quick catch-up meeting. No issues
-- Sprint progressing as expected
-
-## 2021-04-16 : Daily Stand-Up
-
-- Quick catch-up meeting. No issues
-- Sprint progressing as expected
+#### Completed Stand-Ups:
+- 2021-04-22
+- 2021-04-21
+- 2021-04-20
+- 2021-04-19
+- 2021-04-16
 
 ## 2021-04-15 : Daily Stand-Up
 
