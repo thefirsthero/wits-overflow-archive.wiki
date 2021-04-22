@@ -105,7 +105,7 @@ Anton to set up base projects and CI/CD.
 Had a quick chat about the way forward 
 
 - [Discord Server](https://discord.gg/CMqfeJHCTp) has been created for team communication (in addition to the whatsapp group).
-- [Github project repo](https://github.com/matlalaReuben/wits-stackoverflow) created.
+- [Github project repo](https://github.com/gltch/wits-overflow) created.
 - Meeting minutes will be captured in Github wiki.
 - Tech Stack decided upon:
    * Front-End App (and website in second semester): [Flutter](https://flutter.dev/)
@@ -113,8 +113,8 @@ Had a quick chat about the way forward
    * Database: PostgresSql
    * Hosting: [Heroku](https://www.heroku.com/)
    * Project Management (Scrum Board): [Taiga](https://www.taiga.io/)
-   * CI/CD: Github actions integrate well with Heroku.  If this doesn't work, [Travis CI](https://www.travis-ci.com/)
-   * Code Coverage: Coveralls (also check if github actions doesn't work for this to minimise tech stack)
+   * CI/CD: Github actions integrate well with Heroku.
+   * Code Coverage: https://app.codecov.io/
 
 **Actions**
 
