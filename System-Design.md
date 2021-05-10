@@ -69,4 +69,4 @@ When the user clicks on a question link in the news feed, they are redirected to
 
 ## State diagram
 
-![State diagram](https://github.com/gltch/wits-overflow/blob/system-design/assets/diagrams/StateDiagram.drawio)
+![State diagram](https://github.com/gltch/wits-overflow/blob/system-design/assets/diagrams/StateDiagram.png)
