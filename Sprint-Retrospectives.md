@@ -4,11 +4,13 @@
 
 > Second retro
 
+- Demo's
 
 
 #### Feedback from Tutor:
 
-- Need to assign points to user stories
+- Need to assign points to user stories.
+- Need to add some more activity diagrams for posting questions, answering etc.
 
 ### 2021-04-12
 
