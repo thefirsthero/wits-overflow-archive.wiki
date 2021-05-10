@@ -1,3 +1,15 @@
+### 2021-05-10
+
+#### Overview
+
+> Second retro
+
+
+
+#### Feedback from Tutor:
+
+- Need to assign points to user stories
+
 ### 2021-04-12
 
 #### Overview
