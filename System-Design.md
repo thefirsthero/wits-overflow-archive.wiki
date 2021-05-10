@@ -66,3 +66,7 @@ When the user clicks on a question link in the news feed, they are redirected to
 ## Use case diagram
 
 ![Use Case Diagram](https://github.com/gltch/wits-overflow/blob/system-design/assets/diagrams/SD%20-%20SPRINT%202%20-%20use%20case%20diagram.png)
+
+## State diagram
+
+![State diagram](https://github.com/gltch/wits-overflow/blob/system-design/assets/diagrams/StateDiagram.drawio)
