@@ -4,8 +4,9 @@
 
 > Second retro
 
-- Demos of all relevant pages
+- Demos of all relevant pages, api and security.
 - Have not done a sprint review yet, waiting on availability from Pierce.
+- Went through system diagrams, designs and meeting minutes.
 
 #### Feedback from Tutor:
 
