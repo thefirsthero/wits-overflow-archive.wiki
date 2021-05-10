@@ -4,13 +4,16 @@
 
 > Second retro
 
-- Demo's
-
+- Demos of all relevant pages
+- Have not done a sprint review yet, waiting on availability from Pierce.
 
 #### Feedback from Tutor:
 
 - Need to assign points to user stories.
 - Need to add some more activity diagrams for posting questions, answering etc.
+- Shorten descriptions on use case diagrams.
+- Work on understanding of diagrams
+- State diagrams should show states rather than transitions.
 
 ### 2021-04-12
 
