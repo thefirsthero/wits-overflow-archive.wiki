@@ -62,3 +62,7 @@ When the user clicks on a question link in the news feed, they are redirected to
 ## Activity Diagram
 
 ![Activity Diagram](https://github.com/gltch/wits-overflow/blob/authorization/assets/images/activity-diagram-transparent-background.png)
+
+## Use case diagram
+
+![Use Case Diagram](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/SD - SPRINT 2 - use case diagram.png)
