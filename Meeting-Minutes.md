@@ -5,6 +5,7 @@
 - Checking for issues and impediments in team.
 
 #### Completed Stand-Ups:
+- 2021-05-10
 - 2021-05-07
 - 2021-05-06
 - 2021-05-05
