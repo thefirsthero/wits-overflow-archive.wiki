@@ -1,3 +1,34 @@
+### 2021-05-11
+
+- Showed Pierce demos of the question posting, question viewing and home screen capabilities as well as the new login exclusive to the wits domain
+- Discussed the requirements for the next sprint
+
+### New Requirements captured:
+
+* Navigation:
+
+    * The side bar should be set up as the main method of navigation. The sidebar should be used to navigate to the user profile page as well as the questions page for each module.
+    * The side bar should utilize an accordion list to display courses and modules.
+
+* Questions:
+
+    * The user should be able to open a specific question to view the body, answer, etc.
+
+* Favorite modules:
+
+    * The user should be able to favorite modules and specific questions.
+    * Only COMS and APPM courses should be catered for at this stage.
+
+* Home Screen:
+    * The home screen should consist of 3 tabs: 
+        * Favorite questions, which displays the user's favorite questions.
+        * Favorite modules, which displays the questions from the user's favorite modules.
+        * Recent, which displays the most recent questions from all modules.
+
+* Coherent:
+
+    * The app should be one coherent piece.
+
 ### 2021-04-12
 
 - Showed Pierce a demo of the login functionality on the app. He is satisfied with the functionality, with the caveat that we remove the alternate login method and only allow google login from wits domain.
