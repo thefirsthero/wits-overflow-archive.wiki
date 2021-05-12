@@ -1,8 +1,11 @@
 ### 2021-05-12 ([Sprint 3](https://tree.taiga.io/project/gltch-software-design-2021-group-22/taskboard/sprint-3-7377))
 
 - **Period:** 2021-05-12 to 2021-05-23
-- Added points to each user story. Using only front and back as indicators, since we do the design and UX in the design sessions at the beginning of each sprint.
-- Feedback from [2021-05-11 sprint review](https://github.com/gltch/wits-overflow/wiki/Sprint-Reviews#2021-05-11) incorporated.
+- Added user stories to sprint.
+- Added tasks to user stories.
+- Added points to each task.
+
+> Feedback from [2021-05-11 sprint review](https://github.com/gltch/wits-overflow/wiki/Sprint-Reviews#2021-05-11) incorporated.
 
 **Stories included in next sprint:**
 
