@@ -4,10 +4,6 @@
 - Added points to each user story. Using only front and back as indicators, since we do the design and UX in the design sessions at the beginning of each sprint.
 - Feedback from [2021-05-11 sprint review](https://github.com/gltch/wits-overflow/wiki/Sprint-Reviews#2021-05-11) incorporated.
 
-**Sprint Goal:**
-
-
-
 **Stories included in next sprint:**
 
 - #50: Question Page
