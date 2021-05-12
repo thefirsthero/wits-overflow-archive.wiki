@@ -1,9 +1,8 @@
 ### 2021-05-12 ([Sprint 3](https://tree.taiga.io/project/gltch-software-design-2021-group-22/taskboard/sprint-3-7377))
 
-- **Start Date:** 2021-05-12
-- **End Date:** 2021-05-23
-
-Feedback from [2021-05-11 sprint review](https://github.com/gltch/wits-overflow/wiki/Sprint-Reviews#2021-05-11) incorporated.
+- **Period:** 2021-05-12 to 2021-05-23
+- Added points to each user story. Using only front and back as indicators, since we do the design and UX in the design sessions at the beginning of each sprint.
+- Feedback from [2021-05-11 sprint review](https://github.com/gltch/wits-overflow/wiki/Sprint-Reviews#2021-05-11) incorporated.
 
 **Sprint Goal:**
 
@@ -11,9 +10,12 @@ Feedback from [2021-05-11 sprint review](https://github.com/gltch/wits-overflow/
 
 **Stories included in next sprint:**
 
-- #34 Home screen 
-- #4 Filter by module and course
-- 
+- #50: Question Page
+- #34: Home screen 
+- #38: Side-Bar Menu
+- #5: Favourite modules and courses
+- #9: Answer a question
+- #52: Styling
 
 ---
 
