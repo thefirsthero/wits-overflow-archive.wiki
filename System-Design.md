@@ -56,6 +56,14 @@ The authentication flow is detailed below:
 
 ![Authentication Flow](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Auth%20Flow.png)
 
+## System Workflow
+
+### Asking and Answering Questions
+
+Each user of the system (except a moderator) is able to post questions, reply to other user's questions, add comments to posts, vote on questions and answers and mark answers as answered.  The diagram below lists the basic sequence in which such events can occur.
+
+![Asking and Answering Questions](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Asking%20and%20Answering%20Questions.png)
+
 ## UI Design
 
 ### Login / Welcome Page
