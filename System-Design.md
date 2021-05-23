@@ -67,17 +67,3 @@ When the user clicks on a question link in the news feed, they are redirected to
 
 ![Questions and Answers](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/UI%20Design-Question%20Page.png)
 
-## Class diagram
-
-![Class diagram](https://github.com/gltch/wits-overflow/blob/authorization/assets/images/class-diagram-transparent-background.png?raw=true)
-
-## Activity Diagram
-
-![Activity Diagram](https://github.com/gltch/wits-overflow/blob/authorization/assets/images/activity-diagram-transparent-background.png)
-
-
-
-
-## State diagram
-
-![State diagram](https://github.com/gltch/wits-overflow/blob/system-design/assets/diagrams/StateDiagram.png)
