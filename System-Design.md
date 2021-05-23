@@ -64,6 +64,10 @@ Each user of the system (except a moderator) is able to post questions, reply to
 
 ![Asking and Answering Questions](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Asking%20and%20Answering%20Questions.png)
 
+The diagram below details the basic workflow that a user (student) will follow when navigating the application functions.
+
+![Moderation Workflow](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Student%20Workflow.png)
+
 ### Moderation
 
 To ensure that the system is used in a conscientious and fair manner, cerain users can be assigned the moderator role, which will allow them to moderate the posts of other users.  This includes being able to warn users when their posts do not adhere to the community standards / policies, temporarily ban or warn users when they do not adhere to the guidelines and delete posts if the posts are offensive or do not adhere to the system guideline.
