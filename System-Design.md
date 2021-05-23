@@ -40,7 +40,7 @@ The final goal is to have three user roles, each of which can perform different 
 - **Student** \
   A student is the main user of the application, and is able to perform the most basic functions that the application provides.
 - **Moderator** \
-  A moderator is there to maintain order in the data that the system stores, and is able to manage other user's posts to ensure that the fair-use policies of the system are adhered to.
+  A moderator is there to maintain order in the data that the system stores, and is able to manage other user's posts to ensure that the fair-use policies of the system are adhered to.  A student can also be a moderator.
 - **Lecturer** \
   The lecturer has full access to all of the functionality that the system provides.
 
