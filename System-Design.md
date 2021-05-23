@@ -44,6 +44,8 @@ The final goal is to have three user roles, each of which can perform different 
 - **Lecturer** \
   The lecturer has full access to all of the functionality that the system provides.
 
+The diagram below details the functions that are available for each role.
+
 ![Use Case Diagram](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Use%20Case%20Diagram.png)
 
 ## System Security
