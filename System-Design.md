@@ -37,11 +37,11 @@ The following diagram gives a detailed view of all of the data that will be stor
 ## User Interaction
 
 The final goal is to have three user roles, each of which can perform different actions depending on the permissions they are granted.  They are:
-- Student \
+- **Student** \
   A student is the main user of the application, and is able to perform the most basic functions that the application provides.
-- Moderator \
+- **Moderator** \
   A moderator is there to maintain order in the data that the system stores, and is able to manage other user's posts to ensure that the fair-use policies of the system are adhered to.
-- Lecturer \
+- **Lecturer** \
   The lecturer has full access to all of the functionality that the system provides.
 
 ![Use Case Diagram](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Use%20Case%20Diagram.png)
