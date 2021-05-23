@@ -36,9 +36,9 @@ The following diagram gives a detailed view of all of the data that will be stor
 
 ## System Components
 
-The main components that the system requires to function are displayed in the diagram below.  The post viewer module caters for the viewing of questions, answers and comments, while the post editor module caters for the creation and updating of those items.  For data reading and persistence, the firebase data store provides interfaces for accessing the data and for the authentication flow the firebase authentication component provides interfaces for user authentication and token verificaton.
+The main components that the system requires to function are displayed in the diagram below.  The _Post Viewer_ module caters for the viewing of questions, answers and comments, while the _Post Editor_ module caters for the creation and updating of those items.  For data reading and persistence, the firebase data store provides interfaces for accessing the data and for the authentication flow the firebase authentication component provides interfaces for user authentication and token verificaton.  The _Navigation_ module provides the functionality used for system navigation, whilst the _Course and Module Editor_ modules provide the functionality required for administrators (lecturers) to edit and otherwise maintain the list of courses and underlying modules.  The _Profile Viewer_ module provides for the display of user information
 
-![System Modules and Components](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/System%20Modules20and20Components.png)
+![System Modules and Components](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/System%20Modules%20and%20Components.png)
 
 ## User Interaction
 
