@@ -1,8 +1,10 @@
 ## High-Level System Overview
 
+At a high-level (diagram below) the system comprises of a flutter application, which will be ported to a stand-alone web application as well as a number of mobile applications (android and ios) which can be distributed to end-users.  The web application and mobile apps store their data in the cloud, specifically Firebase Storage, so as to facilitate the sharing of data.
+
 ![High-Level System Design](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/High-Level%20System%20Overview.png)
 
-At a high-level (diagram below) the system comprises of a flutter application, which will be ported to a stand-alone web application as well as a number of mobile applications (android and ios) which can be distributed to end-users.  The web application and mobile apps store their data in the cloud, specifically Firebase Storage, so as to facilitate the sharing of data.
+The mobile applications will run on the individual user's devices and the web application will be hosted in Heroku.  The database is maintained and hosted in Firebase.
 
 ![Deployment Diagram](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Deployment%20Diagram.png)
 
