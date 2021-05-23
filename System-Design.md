@@ -1,8 +1,6 @@
 ## High-Level System Overview
 
-![High-Level System Overview](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/High-Level%20System%20Overview.png)
-
-At a high level, the system will consist of a backend database to store the system data using PostgreSql as available with our hosting provider (Heroku), which will be accessible via a secured NodeJs api.  On top of the api we will have secure, thin clients (e.g. Mobile applications and a web application) which will be developed using flutter to ensure that the front-end is cross-platform compatible.
+At a high-level (diagram below) the system comprises of a flutter application, which will be ported to a stand-alone web application hosted on Heroku as well as a number of mobile applications (android and ios) which can be distributed to end-users.  The web application and mobile apps store their data in the cloud, specifically Firebase Storage, so as to facilitate the sharing of data.
 
 ![Deployment Diagram](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Deployment%20Diagram.png)
 
