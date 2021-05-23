@@ -34,6 +34,12 @@ The following diagram gives a detailed view of all of the data that will be stor
 
 ![Database Design](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Database%20Diagram.png)
 
+## System Components
+
+The main components that the system requires to function are displayed in the diagram below.  The post viewer module caters for the viewing of questions, answers and comments, while the post editor module caters for the creation and updating of those items.  For data reading and persistence, the firebase data store provides interfaces for accessing the data and for the authentication flow the firebase authentication component provides interfaces for user authentication and token verificaton.
+
+![System Modules and Components](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/System%20Modules20and20Components.png)
+
 ## User Interaction
 
 The final goal is to have three user roles, each of which can perform different actions depending on the permissions they are granted.  They are:
