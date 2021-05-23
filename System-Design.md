@@ -28,6 +28,14 @@ The database will store all of the questions and answers posted by users.  It wi
 
 ![Use Case Diagram](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Use%20Case%20Diagram.png)
 
+## System Security
+
+We decided to use Firebase to handle the authentication flow for the system, since the requirement is that we use Google authentication and Firebase simplifies the authentication flow (and also provides our database storage function, so we get the added benefit of minimizing reliance on third-party providers).
+
+The authentication flow is detailed below:
+
+![Authentication Flow](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Auth%20Flow.png)
+
 ## UI Design
 
 ### Login / Welcome Page
