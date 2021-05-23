@@ -24,6 +24,10 @@ Provision will be made for the system to store a list of (pre-configured) course
 
 The database will store all of the questions and answers posted by users.  It will also store a collection of comments that can be made on each question and answer.
 
+## User Interaction
+
+![Use Case Diagram](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Use%20Case%20Diagram.png)
+
 ## UI Design
 
 ### Login / Welcome Page
@@ -63,9 +67,8 @@ When the user clicks on a question link in the news feed, they are redirected to
 
 ![Activity Diagram](https://github.com/gltch/wits-overflow/blob/authorization/assets/images/activity-diagram-transparent-background.png)
 
-## Use case diagram
 
-![Use Case Diagram](https://github.com/gltch/wits-overflow/blob/system-design/assets/diagrams/SD%20-%20SPRINT%202%20-%20use%20case%20diagram.png)
+
 
 ## State diagram
 
