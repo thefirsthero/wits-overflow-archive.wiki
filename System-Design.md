@@ -10,9 +10,7 @@ The mobile applications will run on the individual user's devices and the web ap
 
 ## Database Design
 
-![Database Design](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Database%20Design.png)
-
-
+The main data that needs to be stored are listed below.
 
 ### Users
 
@@ -25,6 +23,10 @@ Provision will be made for the system to store a list of (pre-configured) course
 ### Questions, Answers and User Comments
 
 The database will store all of the questions and answers posted by users.  It will also store a collection of comments that can be made on each question and answer.
+
+The following diagram gives a detailed view of all of the data that will be stored as well as the relationships between the different data models.
+
+![Database Design](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Database%20Diagram.png)
 
 ## User Interaction
 
