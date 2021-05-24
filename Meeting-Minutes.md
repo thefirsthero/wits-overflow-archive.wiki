@@ -1,3 +1,36 @@
+## Sprint 3: Stand-Up Meetings
+
+- Time-boxed catch-up meeting.
+- Sprint status checks.
+- Checking for issues and impediments in team.
+
+#### Completed Stand-Ups:
+
+- 2021-05-24
+- 2021-05-21
+- 2021-05-20
+- 2021-05-19
+- 2021-05-18
+- 2021-05-17
+- 2021-05-14
+- 2021-05-13
+- 2021-05-12
+
+## 2021-05-11 - Sprint Planning Meeting
+
+- Had a quick meeting to discuss the coming sprint.
+- Added backlog items
+- Added tasks and story points
+- Discussed design and the way forward
+
+## 2021-05-11 - Sprint Review Meeting
+
+[Sprint 2 - Review Meeting Notes](https://github.com/gltch/wits-overflow/wiki/Sprint-Reviews)
+
+## 2021-05-10 - Sprint Retrospective Meeting
+
+[Sprint 2 - Retrospective Meeting Notes](https://github.com/gltch/wits-overflow/wiki/Sprint-Reviews)
+
 ## Stand-Up Meetings
 
 - Time-boxed catch-up meeting.
