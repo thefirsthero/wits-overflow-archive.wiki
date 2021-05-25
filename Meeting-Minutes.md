@@ -1,6 +1,6 @@
 ## 2021-05-25 - Sprint 3 : Sprint Review
 
-[Sprint Review Meeting Notes](https://github.com/gltch/wits-overflow/wiki/Sprint-Reviews#2021-05-25)
+[Sprint 3 - Review Meeting Notes](https://github.com/gltch/wits-overflow/wiki/Sprint-Reviews#2021-05-25)
 
 ## Sprint 3: Stand-Up Meetings
 
