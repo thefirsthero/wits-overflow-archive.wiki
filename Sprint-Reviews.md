@@ -1,5 +1,6 @@
 ### 2021-05-25
 
+- Demo'd sidebar navigation
 
 #### New Requirements Captured:
 
