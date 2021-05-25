@@ -1,10 +1,23 @@
 ### 2021-05-25
 
-- Demo'd sidebar navigation
+- Demo'd functionality to Pierce.
 
 #### New Requirements Captured:
 
+Tabs on Home Screen:
+- Home Tab: Infinite scroll with posts sorted by activity (e.g. upvotes, new questions, new topics, new comments)
+- Favourites Tab: Same as home, but limited to your favourite courses and modules
+- My Posts: Same as above by limited to posts the user created.
 
+New Features:
+- Voting on posts. Should affect display order.
+- Marking a answer as accepted. Should show green tick next to answer.
+- **Must** show full integration by the next sprint!
+- Add metadata to the profile page.  Stuff like:
+  - How many questions user has asked.
+  - Number of upvotes.
+  - Number of comments on questions.
+  - ...
 
 ### 2021-05-11
 
