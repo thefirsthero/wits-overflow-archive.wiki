@@ -1,3 +1,19 @@
+#### Sprint 4 - Completed Stand-Ups:
+
+- 2021-06-04
+- 2021-06-03
+- 2021-06-02
+- 2021-06-01
+- 2021-05-31
+- 2021-05-28
+- 2021-05-27
+- 2021-05-26
+- 2021-05-25
+
+## 2021-05-25 - Sprint 4 : Sprint Planning
+
+[Print 4 - Sprint Planning](https://github.com/gltch/wits-overflow/wiki/Sprint-Planning#2021-05-25-sprint-4)
+
 ## 2021-05-25 - Sprint 3 : Sprint Review
 
 [Sprint 3 - Review Meeting Notes](https://github.com/gltch/wits-overflow/wiki/Sprint-Reviews#2021-05-25)
