@@ -1,3 +1,21 @@
+### 2021-05-25 ([Sprint 4](https://tree.taiga.io/project/gltch-software-design-2021-group-22/taskboard/sprint-4-5008))
+
+- **Period:** 2021-05-24 to 2021-06-07
+- Added user stories to sprint.
+- Added tasks to user stories.
+- Added points to each task.
+
+> Feedback from [2021-05-25 sprint review](https://github.com/gltch/wits-overflow/wiki/Sprint-Reviews#2021-05-25) incorporated.
+
+**Stories included in next sprint:**
+
+- #71 : Home Screen
+- #70 : Profile Metadata
+- #69 : Full Integration
+- #68 : Mark answer as accepted
+- #10 : Vote on answers and questions
+- #82 : Styling Updates
+
 ### 2021-05-12 ([Sprint 3](https://tree.taiga.io/project/gltch-software-design-2021-group-22/taskboard/sprint-3-7377))
 
 - **Period:** 2021-05-12 to 2021-05-23
