@@ -1,3 +1,18 @@
+### 2021-05-24
+
+#### Overview
+
+> Third retro
+
+- Demos of all relevant pages, api and security.
+- Have not done a sprint review yet, waiting on availability from Pierce.
+- Went through system diagrams, designs and meeting minutes.
+
+#### Feedback from Tutor:
+
+- Need to make sure stories match acceptance tests before moving to done.
+- Need to be able to show what was done.
+
 ### 2021-05-10
 
 #### Overview
