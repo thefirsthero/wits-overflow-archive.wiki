@@ -12,7 +12,7 @@
 #### Development Team
 
 - Anastacia Mkhondo (1624102) 
-- Anton Stott (1759765)
+- ~~Anton Stott (1759765)~~
 - Mbusiso Siso (2126210)
 - Motsoaledi Matlala (1497069)
 - Mulalo Moditambi (1828618)
